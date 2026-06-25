@@ -3,8 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
     <link rel="stylesheet" href="styles/style.css">
     <script type="text/javascript" src="script/svetofor_script.js"></script>
+    
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <link rel="shortcut icon" href="resources/icons/svetofor_icon-128.png" />
+
     <title>Регулировка движения</title>
     
 </head>
@@ -50,5 +58,19 @@
         </footer> 
     </main>
     
+
+    <script>
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js')
+            .then((registration) => {
+            console.log('Service Worker успешно зарегистрирован', registration.scope);
+            })
+            .catch((error) => {
+            console.error('Ошибка регистрации Service Worker:', error);
+            });
+        });
+    }
+    </script>
 </body>
 </html>
