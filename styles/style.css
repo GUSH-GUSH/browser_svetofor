@@ -19,7 +19,10 @@ main {
     width: 100%;
     display: flex;
     justify-content: center;
-    background-color: #fff;
+    background-image: url("https://img.magnific.com/free-vector/serene-forest-clearing-vector-illustration_1308-165715.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 15%;
 }
 
 .svetofor{
