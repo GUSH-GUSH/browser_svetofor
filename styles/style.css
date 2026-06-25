@@ -36,7 +36,6 @@ main {
 .svetofor__body-wrapper{
     position: relative;
     width: 100%;
-    background-color: #ffbcbc;
 }
 
 .svetofor__body-wrapper::after{
@@ -54,6 +53,7 @@ main {
     flex-direction: column;
     padding: 5% 0;
     box-shadow: 0px 5px 200px rgba(0,0,0,0.5);
+    border-radius: 10px;
 
 }
 
